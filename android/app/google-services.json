@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "214169630985",
+    "project_id": "zulekha-order-hub-cafa7",
+    "storage_bucket": "zulekha-order-hub-cafa7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214169630985:android:5514b40e2de3f7a4353bd8",
+        "android_client_info": {
+          "package_name": "com.example.zulekha_food_app_v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEzJHg-H8hJgyAUMOfWdcZFKBraiev8vY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
